@@ -58,11 +58,6 @@
 
 <br/><br/>
 
-<!-- FUN / FOOTER BADGES -->
-<img src="https://forthebadge.com/images/badges/powered-by-black-magic.svg" />
-<img src="http://ForTheBadge.com/images/badges/built-by-developers.svg" />
-<img src="https://forthebadge.com/images/badges/uses-brains.svg" />
-
 <br/><br/>
 
 <!-- VISITOR COUNTER (replace YOUR_GH_USER) -->
